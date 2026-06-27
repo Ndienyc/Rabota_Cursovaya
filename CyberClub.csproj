@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>CyberClub</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Data.OleDb" Version="8.0.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="AuthDB.accdb"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
+    <None Update="ClubDB.accdb"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="LoginForm.Designer.cs"><DependentUpon>LoginForm.cs</DependentUpon></Compile>
+    <Compile Update="RegisterForm.Designer.cs"><DependentUpon>RegisterForm.cs</DependentUpon></Compile>
+    <Compile Update="MainForm.Designer.cs"><DependentUpon>MainForm.cs</DependentUpon></Compile>
+    <Compile Update="BookComputerForm.Designer.cs"><DependentUpon>BookComputerForm.cs</DependentUpon></Compile>
+    <Compile Update="MyBookingsForm.Designer.cs"><DependentUpon>MyBookingsForm.cs</DependentUpon></Compile>
+    <Compile Update="ProfileForm.Designer.cs"><DependentUpon>ProfileForm.cs</DependentUpon></Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Assets\club.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>
+
+
+
+
+
