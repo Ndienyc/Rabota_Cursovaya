@@ -1,0 +1,77 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>CyberClubV2</RootNamespace>
+  </PropertyGroup>
+
+  <!-- Пакет для работы с базами данных Access (.accdb) -->
+  <ItemGroup>
+    <PackageReference Include="System.Data.OleDb" Version="8.0.1" />
+  </ItemGroup>
+
+  <!-- Копируем базы данных рядом с exe при каждой сборке -->
+  <ItemGroup>
+    <None Update="AuthDB.accdb">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="ClubDB.accdb">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <!-- Связываем Designer-файлы с основными файлами форм -->
+  <ItemGroup>
+    <Compile Update="LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="RegisterForm.Designer.cs">
+      <DependentUpon>RegisterForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="ZonesInfoForm.Designer.cs">
+      <DependentUpon>ZonesInfoForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="BookComputerForm.Designer.cs">
+      <DependentUpon>BookComputerForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="MyBookingsForm.Designer.cs">
+      <DependentUpon>MyBookingsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="ProfileForm.Designer.cs">
+      <DependentUpon>ProfileForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="AdminMainForm.Designer.cs">
+      <DependentUpon>AdminMainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="ManageUsersForm.Designer.cs">
+      <DependentUpon>ManageUsersForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="ManageComputersForm.Designer.cs">
+      <DependentUpon>ManageComputersForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="StatsForm.Designer.cs">
+      <DependentUpon>StatsForm.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Assets\club.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="EditUserCredentialsForm.Designer.cs">
+      <DependentUpon>EditUserCredentialsForm.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+</Project>
+
+
+
